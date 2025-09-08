@@ -5,7 +5,7 @@
 ## 环境
 
 - Unity版本：2022.3.34。
-- [protobuf-net](https://github.com/protobuf-net/protobuf-net)。
+- [protobuf-net 3.2.56](https://github.com/protobuf-net/protobuf-net)。
 
 ## 使用指南
 
