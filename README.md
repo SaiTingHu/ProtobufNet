@@ -5,7 +5,8 @@
 ## 环境
 
 - Unity版本：2022.3.34。
+- [protobuf-net](https://github.com/protobuf-net/protobuf-net)。
 
 ## 使用指南
 
-- [protobuf-net](https://github.com/protobuf-net/protobuf-net)。
+- [ProtobufNet](https://wanderer.blog.csdn.net/article/details/151322727) - 使用ProtobufNet处理数据。
